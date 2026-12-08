@@ -1,0 +1,6 @@
+﻿Study,Prediction target,Methods,Forecast horizon,Decision layer,Key limitation relative to this thesis
+Granado et al. (2022),Capacity-SOH,"LR, SVM, kNN, RF, GBT (kNN best)",Up to 200 cycles ahead (R2>0.97),None,Cruise-phase data only; omits take-off/landing; capacity target
+Mitici et al. (2023),Capacity-SOH; RUL (cycles),RF (SOH); XGBoost (RUL),End-of-life / single-horizon RUL,None,Capacity/cycle target; not per-mission landing voltage; not multi-horizon
+Mallimoggala & Devi (2025),"SOC, SOH, RUL","CatBoost, LightGBM",Single target (not multi-horizon),None,Capacity-centric; no landing-voltage target or decision layer
+"Generic LIB deep-learning prognostics (e.g., Zhang 2018; Ungurean 2020)",Capacity / RUL,"LSTM, GRU, CNN-RNN, attention",Varies (single target),Rarely,Not the eVTOL duty cycle; capacity-based; no landing-segment safety target
+This thesis,Landing voltage minimum (per mission),Persistence & XGBoost baselines + residual LSTM/GRU,"Multi-horizon k in {1,10,25,50,100} missions",Yes (combined-horizon alarm + functional RUL + lead time),Single cell chemistry; laboratory profile

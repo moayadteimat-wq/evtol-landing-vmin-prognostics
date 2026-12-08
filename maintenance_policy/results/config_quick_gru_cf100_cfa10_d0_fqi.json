@@ -1,0 +1,20 @@
+{
+  "mode": "quick",
+  "model": "gru",
+  "cost": {
+    "C_fail": 100.0,
+    "c_life": 1.0,
+    "C_FA": 10.0
+  },
+  "delay": 0,
+  "sigmas": [
+    0,
+    20
+  ],
+  "seeds": [
+    0
+  ],
+  "steps": 60000,
+  "forecasts_csv": "forecasts/forecasts.csv",
+  "started": "2026-10-12 02:12"
+}

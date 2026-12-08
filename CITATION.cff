@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code or these data tables, please cite this repository and the raw dataset (Bills et al., 2023)."
+title: "Landing-voltage prognostics and maintenance decisions for eVTOL lithium-ion batteries: frozen results, forecasts and decision-layer replay environment"
+type: software
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/moayadteimat-wq/evtol-landing-vmin-prognostics"
+authors:
+  - family-names: Al-Teimat
+    given-names: Moayad H. S.
+    affiliation: "Department of Industrial Engineering, The Hashemite University, Zarqa, Jordan"
+    orcid: "https://orcid.org/0009-0005-0593-8780"
+keywords:
+  - lithium-ion battery
+  - eVTOL
+  - prognostics
+  - landing voltage
+  - remaining useful life
+  - predictive maintenance
+  - conformal prediction
+  - reinforcement learning
+  - fitted Q-iteration
+references:
+  - type: article
+    title: "A battery dataset for electric vertical takeoff and landing aircraft"
+    authors:
+      - family-names: Bills
+        given-names: Alexander
+      - family-names: Sripad
+        given-names: Shashank
+      - family-names: Fredericks
+        given-names: Leif
+      - family-names: Guttenberg
+        given-names: Matthew
+      - family-names: Charles
+        given-names: Devin
+      - family-names: Frank
+        given-names: Evan
+      - family-names: Viswanathan
+        given-names: Venkatasubramanian
+    journal: "Scientific Data"
+    volume: 10
+    year: 2023
+    doi: 10.1038/s41597-023-02180-5

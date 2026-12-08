@@ -1,0 +1,24 @@
+{
+  "mode": "full",
+  "model": "gru",
+  "cost": {
+    "C_fail": 100.0,
+    "c_life": 1.0,
+    "C_FA": 10.0
+  },
+  "delay": 10,
+  "sigmas": [
+    0,
+    10,
+    20,
+    40
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "steps": 150000,
+  "forecasts_csv": "forecasts/forecasts.csv",
+  "started": "2026-10-11 23:03"
+}

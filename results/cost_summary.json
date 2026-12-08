@@ -1,0 +1,15 @@
+{
+  "discarded_missions": 1103,
+  "fleet_life": 14073,
+  "discarded_pct": 7.8,
+  "median_pct": 7.7,
+  "worst_cell": "VAH23",
+  "worst_pct": 42.3,
+  "fixed_interval": 529,
+  "fixed_waste": 5868,
+  "fixed_waste_pct": 42,
+  "ratios_optimal": [
+    1,
+    200
+  ]
+}

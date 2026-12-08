@@ -1,0 +1,10 @@
+{
+  "source": "prognostics/12_sequence_models.py output (results/seqmodel_preds.parquet): GRU seed 0 and last-known-anchor XGBoost, LOCO",
+  "y_pred_gru / y_pred_xgb": "forecast of landing Vmin (V) for mission mission_idx + k, made at mission_idx",
+  "y_true": "observed landing Vmin (V) at target_mission",
+  "halfwidthNN_V": "split-conformal prediction-interval half-width at nominal coverage NN %, per horizon, LOCO calibration (conformal_summary.csv MPIW/2)",
+  "land_vmin / soh_pct": "observed state at the anchor mission (available to the policy)",
+  "eol_mission": "first clean mission with land_vmin <= 2.55 V (functional failure); NaN = never reached",
+  "note": "Frozen input of the maintenance-decision experiments (Paper B). prognostics/build_forecasts.py regenerates it exactly from the files above.",
+  "frozen": "2026-10-11"
+}

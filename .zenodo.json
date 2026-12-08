@@ -1,0 +1,50 @@
+{
+  "title": "Landing-voltage prognostics and maintenance decisions for eVTOL lithium-ion batteries: frozen results, forecasts and decision-layer replay environment",
+  "upload_type": "software",
+  "description": "<p>Frozen result tables, 300-dpi figures, leave-one-cell-out landing-voltage-minimum forecasts (95,631 rows) and the Gymnasium replay environment, threshold rule, offline fitted-Q-iteration policy and PPO baseline behind two papers derived from the MSc thesis <em>Machine Learning-Based Predictive Model for Lithium-Ion Battery Discharge Behavior Under High-Demand Operating Conditions in eVTOL Applications</em> (The Hashemite University, 2026).</p><p>Paper A: <em>Forecasting landing voltage minimum instead of capacity-based state of health: multi-horizon prognostics of lithium-ion cells under eVTOL duty cycles</em> (prepared for the Journal of Energy Storage). Paper B: <em>From landing-voltage forecasts to retirement decisions: policy value versus forecast accuracy for eVTOL battery maintenance</em> (in preparation).</p><p>Raw data: Bills et al. (2023), Sci. Data 10, 344, figshare 10.1184/R1/14226830.v2 (CC BY 4.0), not redistributed here. Every number in the papers traces to a file listed in ASSET_MANIFEST.md with its SHA-256.</p>",
+  "creators": [
+    {
+      "name": "Al-Teimat, Moayad H. S.",
+      "affiliation": "Department of Industrial Engineering, The Hashemite University, Zarqa, Jordan",
+      "orcid": "0009-0005-0593-8780"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Hamasha, Mohammad M.",
+      "affiliation": "Department of Industrial Engineering, The Hashemite University, Zarqa, Jordan",
+      "type": "Supervisor"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "lithium-ion battery",
+    "eVTOL",
+    "prognostics",
+    "landing voltage",
+    "remaining useful life",
+    "predictive maintenance",
+    "conformal prediction",
+    "reinforcement learning",
+    "fitted Q-iteration",
+    "Gymnasium"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41597-023-02180-5",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1184/R1/14226830.v2",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ],
+  "language": "eng",
+  "version": "1.0.0",
+  "notes": "Code is MIT; derived data tables, forecasts and figures are CC BY 4.0 (see LICENSE)."
+}

@@ -1,0 +1,2 @@
+# keep every file byte-identical to the SHA-256 values in ASSET_MANIFEST.md
+* -text

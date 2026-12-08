@@ -1,0 +1,23 @@
+cell,group,amb_C,chg_C,eoc_V,cruise_s_nom,p_scale
+VAH01,Baseline,25,1.0,4.2,800,1.0
+VAH02,Cruise duration,25,1.0,4.2,1000,1.0
+VAH05,Discharge power,25,1.0,4.2,800,0.9
+VAH06,Charge current,25,0.5,4.2,800,1.0
+VAH07,EOC voltage,25,1.0,4.0,800,1.0
+VAH09,Ambient temperature,20,1.0,4.2,800,1.0
+VAH10,Ambient temperature,30,1.0,4.2,800,1.0
+VAH11,Discharge power,25,1.0,4.2,800,0.8
+VAH12,Cruise duration,25,1.0,4.2,400,1.0
+VAH13,Cruise duration,25,1.0,4.2,600,1.0
+VAH15,Cruise duration,25,1.0,4.2,1000,1.0
+VAH16,Charge current,25,1.5,4.2,800,1.0
+VAH17,Baseline,25,1.0,4.2,800,1.0
+VAH20,Charge current,25,1.5,4.2,800,1.0
+VAH22,Cruise duration,25,1.0,4.2,1000,1.0
+VAH23,EOC voltage,25,1.0,4.1,800,1.0
+VAH24,Charge current,25,0.5,4.2,800,1.0
+VAH25,Ambient temperature,20,1.0,4.2,800,1.0
+VAH26,Cruise duration,25,1.0,4.2,600,1.0
+VAH27,Baseline,25,1.0,4.2,800,1.0
+VAH28,Discharge power,25,1.0,4.2,800,0.9
+VAH30,Ambient temperature,35,1.0,4.2,800,1.0

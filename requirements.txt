@@ -1,0 +1,12 @@
+# Python 3.11+ (developed on 3.13, CPU only)
+numpy>=2.0
+pandas>=2.2
+pyarrow>=15
+scipy>=1.12
+matplotlib>=3.8
+xgboost>=2.0
+torch>=2.2
+# maintenance_policy/ (Paper B) additionally needs:
+scikit-learn>=1.5
+gymnasium>=1.0
+stable-baselines3>=2.3

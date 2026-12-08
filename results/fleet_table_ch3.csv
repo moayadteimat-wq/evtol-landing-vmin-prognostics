@@ -1,0 +1,23 @@
+cell,protocol,n_missions,final_SOH_pct,final_land_vmin,functional_EOL,recut
+VAH01,Baseline,829,82.4,2.5,810,
+VAH02,Cruise 1000 s,611,83.2,2.5,584,
+VAH05,Power −10%,1515,78.5,2.5,1505,yes
+VAH06,Charge C/2,941,80.8,2.5,948,yes
+VAH07,EOC 4.0 V,267,99.9,2.5,226,yes
+VAH09,Ambient 20 °C,784,79.5,2.5,790,yes
+VAH10,Ambient 30 °C,1400,75.3,2.715,—,
+VAH11,Power −20%,2203,72.4,2.5,2202,
+VAH12,Cruise 400 s,2302,73.5,2.851,—,
+VAH13,Cruise 600 s,1020,78.0,2.5,1017,
+VAH15,Cruise 1000 s,542,84.4,2.628,—,
+VAH16,Charge 1.5C,547,85.1,2.729,—,
+VAH17,Baseline,981,79.4,2.5,946,
+VAH20,Charge 1.5C,598,82.4,2.5,592,
+VAH22,Cruise 1000 s,539,88.6,2.5,524,yes
+VAH23,EOC 4.1 V,682,86.3,2.5,681,
+VAH24,Charge C/2,784,81.1,2.5,738,
+VAH25,Ambient 20 °C,541,84.4,2.5,534,
+VAH26,Cruise 600 s,1138,79.0,2.5,1094,
+VAH27,Baseline,573,83.7,2.5,549,
+VAH28,Power −10%,1155,81.5,2.861,—,
+VAH30,Ambient 35 °C,900,80.0,2.832,—,

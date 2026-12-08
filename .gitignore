@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+results/cache/
+results/clean/
+data/raw/*.csv
+*_preview.jpg
+~$*
+Thumbs.db
+.DS_Store

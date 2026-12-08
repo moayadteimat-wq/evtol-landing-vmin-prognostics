@@ -1,0 +1,5 @@
+threshold,detect,missed,false_cells,median_lead,life_discarded_pct
+2.55,0.5,8,0,53,6.6
+2.575,0.688,5,0,62,7.7
+2.6,0.938,1,0,55,6.9
+2.625,0.938,1,1,71,8.8

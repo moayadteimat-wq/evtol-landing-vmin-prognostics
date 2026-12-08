@@ -1,0 +1,25 @@
+{
+  "recommended": {
+    "model": "gru",
+    "horizons": [
+      10,
+      25,
+      50
+    ],
+    "alarm_V": 2.6,
+    "V_th": 2.55,
+    "L_MIN": 10
+  },
+  "detection": "15/16",
+  "detect_rate": 0.938,
+  "false_cells": 0,
+  "lead": {
+    "min": 10,
+    "q1": 22.5,
+    "median": 55.0,
+    "q3": 96.0,
+    "max": 288,
+    "mean": 73.5
+  },
+  "sensitivity_rows": 6
+}

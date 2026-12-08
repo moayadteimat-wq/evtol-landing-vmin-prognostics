@@ -73,6 +73,8 @@ Generated 2026-12-08. Every number and figure in the papers traces to one of the
 | `maintenance_policy/results/config_quick_gru_cf100_cfa10_d10_ppo.json` |  | maintenance_policy/run_paperB.py |  | `58fa8c665afcc254a59fdffba9f5fefb167be865454a45374ad57d6e0370f083` |
 | `maintenance_policy/results/config_quick_gru_cf100_cfa50_d10_fqi.json` |  | maintenance_policy/run_paperB.py |  | `43ef3bae0d95aaa9186a7af91064faa2bbbbfb5380b74d2fcf738b60ce6726c0` |
 | `maintenance_policy/results/config_quick_gru_cf500_cfa10_d10_fqi.json` |  | maintenance_policy/run_paperB.py |  | `aa3141d595676a1cbaf295f2196fbddea5cf7d1b54e050abaa1aeb222c7929d3` |
+| `maintenance_policy/results/paperB_fig1_operating_curve.pdf` |  | maintenance_policy/fig1_operating_curve.py | Paper B Fig. 1 | `905dec37b05f338052bf5e1b3bf6e84b83a1aff63ad410a909fa71577c6d8aad` |
+| `maintenance_policy/results/paperB_fig1_operating_curve.png` |  | maintenance_policy/fig1_operating_curve.py | Paper B Fig. 1 | `31c07512a5c6b2bb87b884711206bf8ada7848f0d8e920f4674bee97a0a9b458` |
 | `maintenance_policy/results/paperB_fig3_cost_vs_sigma.pdf` |  | maintenance_policy/make_figs_paperB.py | Paper B Fig. 3 | `a6597a0c9c9514df707475b859bb92d356e4e980d84f356f34140a7f59db3a1c` |
 | `maintenance_policy/results/paperB_fig3_cost_vs_sigma.png` |  | maintenance_policy/make_figs_paperB.py | Paper B Fig. 3 | `92ee0761c7a8cf92ac31890611435d763e737941e6eb133225c17811855c6286` |
 | `maintenance_policy/results/paperB_fig4_percell_lead.pdf` |  | maintenance_policy/make_figs_paperB.py | Paper B Fig. 4 | `ebc684afe4e1a72e5ad2ce82c3b96f3935c22d68931c0503719f15276a875da6` |

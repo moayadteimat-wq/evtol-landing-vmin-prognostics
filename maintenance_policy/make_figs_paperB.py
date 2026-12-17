@@ -4,7 +4,7 @@ Per-cell data for Fig. 4 are transcribed from percell_full_gru_cf100_cfa10_d10_f
 import pandas as pd, numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from pathlib import Path
-plt.rcParams.update({"font.family":"serif","font.size":9,"pdf.fonttype":42,"axes.spines.top":False,"axes.spines.right":False})
+plt.rcParams.update({"font.family":"serif","font.size":9,"pdf.fonttype":42,"axes.spines.top":False,"axes.spines.right":False,"mathtext.fontset":"dejavuserif"})
 R=Path(__file__).resolve().parent/"results"
 
 # ---------- Fig 3 : cost, detection, false alarms vs sigma, three cost ratios ----------
@@ -19,12 +19,12 @@ for j,(lab,f) in enumerate(files.items()):
         axes[0,j].errorbar(q.sigma,q.cost,yerr=q.cost_sd.fillna(0),marker=mk,ms=4,color=col,lw=1.2,capsize=2,label=name)
         axes[1,j].errorbar(q.sigma,q.det,yerr=q.det_sd.fillna(0),marker=mk,ms=4,color=col,lw=1.2,capsize=2)
         axes[2,j].errorbar(q.sigma,q.fa,yerr=q.fa_sd.fillna(0),marker=mk,ms=4,color=col,lw=1.2,capsize=2)
-    axes[0,j].set_title(f"C_fail : c_life : C_FA = {lab}",fontsize=8.5,pad=14)
+    axes[0,j].set_title(r"$C_\mathrm{fail} : c_\mathrm{life} : C_\mathrm{FA}$ = "+lab,fontsize=8.5,pad=14)
     axes[0,j].set_yscale("log"); axes[0,j].set_ylim(700,15000)
     axes[1,j].set_ylim(5,17.5); axes[1,j].set_yticks([6,8,10,12,14,16]); axes[1,j].axhline(16,color="0.8",lw=0.8,ls=":")
     axes[2,j].set_ylim(-0.3,5.8); axes[2,j].set_yticks([0,1,2,3,4,5])
     axes[2,j].set_xlabel("Forecast noise σ (mV)"); axes[2,j].set_xticks(sig)
-axes[0,0].set_ylabel("Fleet cost (c_life units)"); axes[1,0].set_ylabel("Useful detections (of 16)"); axes[2,0].set_ylabel("False-alarm cells (of 6)")
+axes[0,0].set_ylabel(r"Fleet cost ($c_\mathrm{life}$ units)"); axes[1,0].set_ylabel("Useful detections (of 16)"); axes[2,0].set_ylabel("False-alarm cells (of 6)")
 h,l=axes[0,0].get_legend_handles_labels(); axes[1,0].legend(h,l,frameon=False,fontsize=7,loc="lower right")
 for a,l in zip(axes.flat,"abcdefghi"): a.text(0.02,0.97,f"({l})",transform=a.transAxes,fontweight="bold",va="top",fontsize=8.5)
 fig.tight_layout(); fig.savefig(R/"paperB_fig3_cost_vs_sigma.png",dpi=300,bbox_inches="tight"); fig.savefig(R/"paperB_fig3_cost_vs_sigma.pdf",bbox_inches="tight")
